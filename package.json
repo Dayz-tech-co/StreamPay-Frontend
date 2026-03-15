@@ -2,11 +2,11 @@
   "name": "streampay-frontend",
   "version": "0.1.0",
   "private": true,
-  "description": "StreamPay Dashboard — Stellar wallet integration and stream management",
+  "description": "StreamPay Dashboard \u2014 Stellar wallet integration and stream management",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "test": "jest"
   },
